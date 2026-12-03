@@ -1,6 +1,6 @@
 # ktayl-data-platform
 
-Board **#5 (Data Platform)** — the **code** for the minicloud analytical data platform (dlt ingestion +
+The **code** for the minicloud analytical data platform (dlt ingestion +
 dbt transforms + Cube model + Dagster orchestration + Metabase provisioning). This is a **code repo**; it
 is **deployed by `minicloud-gitops`** (`platform/data/data-platform/` — CNPG, ESO, netpols, lake CronJobs,
 Cube, Dagster, Metabase, ArgoCD app), which git-clones this repo and runs the code. (App source here /
@@ -8,9 +8,8 @@ deployment config there — the platform's two-repo convention.)
 
 > **Platform vs IS:** the data platform is a **minicloud (Platform) capability** — domain-agnostic. The
 > insurer (**ktayl-solution IS**) is its *current consumer*; the engine is independent of the business.
-> Full map: [central docs → Data Platform](https://andrelair-platform.github.io/minicloud-platform-docs/platform/data-layer/data-layer-overview).
 
-Slice 1 = the **first thin vertical slice** per the [EA blueprint doctrine](https://andrelair-platform.github.io/minicloud-platform-docs/insurance-platform/enterprise-architecture-blueprint):
+Slice 1 = the **first thin vertical slice** per the EA blueprint doctrine:
 **one real live source → just-enough medallion → one data product → BI.** Deliberately *not* a generic
 connector framework or an OLAP cluster for sources that don't exist yet.
 
